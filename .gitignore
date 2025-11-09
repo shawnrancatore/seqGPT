@@ -1,1 +1,8 @@
 /models/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.pt
+*.pth
+.DS_Store
